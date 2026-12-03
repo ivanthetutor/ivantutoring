@@ -1655,6 +1655,12 @@ body {
   font-weight: 600;
 }
 
+.resistance-verygood {
+  background-color: #6aa84f !important;
+  color: #fff;
+  font-weight: 600;
+}
+
 .resistance-good {
   background-color: #8bc34a !important;
   color: #fff;
@@ -4831,5 +4837,506 @@ iframe {
 
   .resources__container {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ****************MATERIAL MENU FLYOUT (desktop only)**************** */
+.menu__flyout {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  .menu__dropdown-item_flyout {
+    position: relative;
+  }
+
+  .menu__dropdown-item_flyout > .menu__dropdown-link {
+    padding-right: 2rem;
+  }
+
+  .menu__dropdown-item_flyout > .menu__dropdown-link::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: translateY(-50%) rotate(45deg);
+  }
+
+  .menu__flyout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-template-rows: repeat(7, auto);
+    position: absolute;
+    top: -0.5rem;
+    left: 100%;
+    width: 27rem;
+    padding: 0.5rem 0;
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    border: 1px solid rgba(11, 79, 108, 0.15);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-btn);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-8px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+    z-index: 1001;
+  }
+
+  .menu__dropdown-item_flyout:hover > .menu__flyout,
+  .menu__dropdown-item_flyout:focus-within > .menu__flyout {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .menu__item_dropdown:focus-within .menu__dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .menu__dropdown-item_flyout:hover > .menu__dropdown-link {
+    background-color: rgba(11, 79, 108, 0.08);
+    color: var(--color-primary-dark);
+  }
+
+  .menu__flyout-link {
+    display: block;
+    padding: 0.5rem 1.25rem;
+    color: var(--color-text);
+    text-align: left;
+    text-decoration: none;
+    line-height: 1.3;
+  }
+
+  .menu__flyout-link strong {
+    display: block;
+    font-weight: 600;
+  }
+
+  .menu__flyout-link span {
+    font-size: 0.8125rem;
+    color: #55606e;
+  }
+
+  .menu__flyout-link:hover,
+  .menu__flyout-link:focus-visible {
+    background-color: rgba(11, 79, 108, 0.08);
+    color: var(--color-primary-dark);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu__flyout {
+    transition: none;
+  }
+}
+
+/* ****************MATERIAL PAGES**************** */
+.material-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 4rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.material-overview .ffkm-page__description {
+  margin-bottom: 0;
+}
+
+.material-facts {
+  margin: 0;
+  padding: 1rem 2rem;
+  background: var(--color-accent-light);
+  border-radius: var(--radius-md);
+}
+
+.material-facts > div {
+  padding: 0.875rem 0;
+}
+
+.material-facts > div + div {
+  border-top: 1px solid rgba(20, 92, 158, 0.2);
+}
+
+.material-facts dt {
+  font-weight: 600;
+  color: #2f5384;
+}
+
+.material-facts dd {
+  margin: 0.25rem 0 0;
+  line-height: 1.5;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 2rem;
+}
+
+.media-card {
+  padding: 1.75rem 2rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(20, 92, 158, 0.1);
+}
+
+.media-card h3 {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.media-card_good h3 {
+  background: #d9f0da;
+  color: #1b5e20;
+}
+
+.media-card_limited h3 {
+  background: #fff3c4;
+  color: #6b4e00;
+}
+
+.media-card_bad h3 {
+  background: #fbdcd6;
+  color: #8e1f0b;
+}
+
+.media-card ul {
+  padding: 0 0 0 1.1rem;
+  margin: 0;
+  list-style: disc;
+}
+
+.media-card li {
+  padding: 0.3rem 0;
+  line-height: 1.5;
+  list-style: disc;
+}
+
+.material-note {
+  margin-top: 1.25rem;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: #55606e;
+}
+
+.material-note a,
+.chem-search__note a,
+.chem-search__message a,
+.material-types-table a {
+  color: #2f5384;
+  text-decoration: underline;
+}
+
+.compound-table {
+  max-height: 38rem;
+  overflow: auto;
+}
+
+.compound-table th {
+  position: sticky;
+  top: 0;
+}
+
+.compound-table .spec-table th,
+.compound-table .spec-table td {
+  padding: 0.65rem 1rem;
+}
+
+.industry-page__materials .specifications-table.material-types-table {
+  max-height: none;
+}
+
+/* ****************CHEMICAL SEARCH**************** */
+.chem-search {
+  margin-bottom: 4rem;
+  scroll-margin-top: 2rem;
+}
+
+.chem-search__title {
+  margin-bottom: 1rem;
+}
+
+.chem-search__intro {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.chem-search__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.chem-search__field {
+  position: relative;
+  display: flex;
+  gap: 0.75rem;
+  max-width: 46rem;
+}
+
+.chem-search__input {
+  flex: 1;
+  min-width: 0;
+  height: 3.25rem;
+  padding: 0 1.125rem;
+  font: inherit;
+  color: var(--color-text);
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+}
+
+.chem-search__input::placeholder {
+  color: #66707d;
+}
+
+.chem-search__input:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 1px;
+}
+
+.chem-search__button.button {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.chem-search__list {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  max-height: 20rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.375rem 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid rgba(11, 79, 108, 0.25);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 8px 24px rgba(20, 92, 158, 0.2);
+}
+
+.chem-search__list[hidden] {
+  display: none;
+}
+
+.chem-search__option {
+  padding: 0.625rem 1.125rem;
+  cursor: pointer;
+}
+
+.chem-search__option:hover,
+.chem-search__option[aria-selected="true"] {
+  background: var(--color-accent-light);
+}
+
+.chem-search__examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.chem-search__examples-label {
+  color: #55606e;
+}
+
+.chem-search__chip {
+  padding: 0.4rem 0.875rem;
+  font: inherit;
+  font-size: var(--text-sm);
+  color: #2f5384;
+  background: #fff;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.chem-search__chip:hover,
+.chem-search__chip:focus-visible {
+  background: var(--color-accent-light);
+}
+
+.chem-search__result:not(:empty) {
+  margin-top: 2rem;
+}
+
+.chem-search__chemical {
+  margin-bottom: 1rem;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}
+
+.chem-search__message {
+  margin: 1rem 0;
+  line-height: 1.6;
+}
+
+.chem-search__message_warning {
+  padding: 0.875rem 1.125rem;
+  font-weight: 600;
+  background: #fad3cb;
+  border-radius: var(--radius-sm);
+}
+
+.chem-group {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid rgba(20, 92, 158, 0.2);
+}
+
+.chem-group__label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.chem-group__text {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: #55606e;
+}
+
+.chem-group__tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  gap: 0.75rem;
+  align-content: start;
+}
+
+.chem-tile {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--color-text);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+
+.chem-tile__abbr,
+.chem-tile__name,
+.chem-tile__flag {
+  display: block;
+}
+
+.chem-tile__abbr {
+  font-weight: 700;
+}
+
+.chem-tile__name {
+  overflow-wrap: anywhere;
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.chem-tile__flag {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  font-style: italic;
+}
+
+a.chem-tile .chem-tile__abbr {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+a.chem-tile:hover,
+a.chem-tile:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-primary-dark);
+}
+
+.chem-group_excellent .chem-group__label,
+.chem-group_excellent .chem-tile {
+  background: #c5e8c7;
+}
+
+.chem-group_good .chem-group__label,
+.chem-group_good .chem-tile {
+  background: #e4f2cf;
+}
+
+.chem-group_limited .chem-group__label,
+.chem-group_limited .chem-tile {
+  background: #fff0b8;
+}
+
+.chem-group_unsuitable .chem-group__label,
+.chem-group_unsuitable .chem-tile {
+  background: #fad3cb;
+}
+
+.chem-group_nodata .chem-group__label,
+.chem-group_nodata .chem-tile {
+  background: #e6e9ed;
+}
+
+.chem-search__note {
+  margin-top: 2rem;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: #55606e;
+}
+
+@media (max-width: 62rem) {
+  .material-overview {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .chem-search__field {
+    flex-wrap: wrap;
+  }
+
+  .chem-search__input {
+    flex: 1 1 100%;
+  }
+
+  .chem-search__button.button {
+    width: 100%;
+  }
+
+  .chem-search__list {
+    top: 3.5rem;
+  }
+
+  .chem-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .chem-group__tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chem-tile {
+    padding: 0.75rem;
+  }
+
+  .chem-tile__name {
+    font-size: 0.875rem;
+  }
+
+  .media-card {
+    padding: 1.5rem;
   }
 }

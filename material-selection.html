@@ -5,13 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="img/Garlast_Logo_Icon.png" />
-  <title>Material Selection Guide | FFKM & Rubber Compatibility | Garlast</title>
-  <meta name="description" content="Compare Garlast™ FFKM perfluoroelastomer grades, rubber compounds, chemical resistance, and mechanical properties to select the right o-ring or gasket material." />
+  <title>Material Selection Guide | Seal Materials & Chemical Compatibility | Garlast</title>
+  <meta name="description" content="Search chemical compatibility for FFKM, FKM, EPDM, NBR, silicone, and other seal materials, and compare Garlast™ FFKM grades, properties, and Kalrez® equivalents." />
   <meta name="keywords" content="material selection, FFKM grades, perfluoroelastomer, chemical resistance, rubber compatibility, o-ring materials" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Material Selection Guide | FFKM & Rubber Compatibility | Garlast" />
-  <meta property="og:description" content="Compare Garlast™ FFKM perfluoroelastomer grades, rubber compounds, chemical resistance, and mechanical properties to select the right o-ring or gasket material." />
+  <meta property="og:title" content="Material Selection Guide | Seal Materials & Chemical Compatibility | Garlast" />
+  <meta property="og:description" content="Search chemical compatibility for FFKM, FKM, EPDM, NBR, silicone, and other seal materials, and compare Garlast™ FFKM grades, properties, and Kalrez® equivalents." />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -36,7 +36,25 @@
                   <li class="menu__item menu__item_dropdown">
                     <a href="references.html" class="menu__link menu__link--has-dropdown"><span class="menu__link-label">References</span><span class="menu__link-dropdown-hit" aria-hidden="true"></span><span class="menu__dropdown-arrow"></span></a>
                     <ul class="menu__dropdown">
-                    <li><a href="material-selection.html" class="menu__dropdown-link">Material Selection</a></li>
+                    <li class="menu__dropdown-item menu__dropdown-item_flyout">
+                      <a href="material-selection.html" class="menu__dropdown-link">Material Selection</a>
+                      <ul class="menu__flyout" aria-label="Materials">
+                        <li><a href="ffkm.html" class="menu__flyout-link"><strong>FFKM</strong> <span>Perfluoroelastomer</span></a></li>
+                        <li><a href="fkm.html" class="menu__flyout-link"><strong>FKM</strong> <span>Fluoroelastomer</span></a></li>
+                        <li><a href="fepm.html" class="menu__flyout-link"><strong>FEPM</strong> <span>Tetrafluoroethylene / Propylene</span></a></li>
+                        <li><a href="epdm.html" class="menu__flyout-link"><strong>EPDM</strong> <span>Ethylene Propylene</span></a></li>
+                        <li><a href="nbr.html" class="menu__flyout-link"><strong>NBR</strong> <span>Nitrile</span></a></li>
+                        <li><a href="hnbr.html" class="menu__flyout-link"><strong>HNBR</strong> <span>Hydrogenated Nitrile</span></a></li>
+                        <li><a href="silicone.html" class="menu__flyout-link"><strong>VMQ</strong> <span>Silicone</span></a></li>
+                        <li><a href="fluorosilicone.html" class="menu__flyout-link"><strong>FVMQ</strong> <span>Fluorosilicone</span></a></li>
+                        <li><a href="neoprene.html" class="menu__flyout-link"><strong>CR</strong> <span>Neoprene / Chloroprene</span></a></li>
+                        <li><a href="butyl.html" class="menu__flyout-link"><strong>IIR</strong> <span>Butyl</span></a></li>
+                        <li><a href="polyurethane.html" class="menu__flyout-link"><strong>AU / EU</strong> <span>Polyurethane</span></a></li>
+                        <li><a href="polyacrylate.html" class="menu__flyout-link"><strong>ACM</strong> <span>Polyacrylate</span></a></li>
+                        <li><a href="ethylene-acrylic.html" class="menu__flyout-link"><strong>AEM</strong> <span>Ethylene Acrylic</span></a></li>
+                        <li><a href="epichlorohydrin.html" class="menu__flyout-link"><strong>ECO</strong> <span>Epichlorohydrin</span></a></li>
+                      </ul>
+                    </li>
                     <li><a href="size-chart.html" class="menu__dropdown-link">Size Chart</a></li>
                     <li><a href="groove-design.html" class="menu__dropdown-link">O-Ring Groove Design</a></li>
                     <li><a href="failure-analysis.html" class="menu__dropdown-link">Failure Analysis</a></li>
@@ -76,11 +94,30 @@
       <section class="page__main main main_material main_pages">
         <div class="main__container main__container_pages">
           <h1 class="main__title">Material Selection Guide</h1>
-          <div class="main__text main__text_pages">Compare FFKM, FKM, EPDM, NBR, and rubber compounds for o-rings and gaskets.</div>
+          <div class="main__text main__text_pages">Search 1,000+ chemicals to compare seal materials, then find the right Garlast™ grade.</div>
         </div>
       </section>
       <section class="page__industry industry-page">
         <div class="industry-page__container">
+          <section class="chem-search" id="chemical-search" aria-labelledby="chem-search-title">
+            <h2 class="chem-search__title title" id="chem-search-title">Search by Chemical Environment</h2>
+            <p class="chem-search__intro">Enter the chemical or fluid your seal will contact to see how each material type compares.</p>
+            <form class="chem-search__form" id="chemSearchForm" role="search">
+              <label class="chem-search__label" for="chemSearchInput">Chemical or fluid</label>
+              <div class="chem-search__field">
+                <input type="text" id="chemSearchInput" class="chem-search__input" placeholder="e.g., acetone, steam, sulfuric acid, gasoline" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="chemSearchList" />
+                <button type="submit" class="chem-search__button button">Search</button>
+                <ul class="chem-search__list" id="chemSearchList" role="listbox" aria-label="Matching chemicals" hidden></ul>
+              </div>
+            </form>
+            <div class="chem-search__examples" id="chemSearchExamples"></div>
+            <div class="chem-search__result" id="chemSearchResult" aria-live="polite"></div>
+            <noscript><p>Chemical search needs JavaScript. Please <a href="contact.html">contact Garlast</a> for compatibility information.</p></noscript>
+            <p class="chem-search__note">
+              Ratings come from published data and laboratory immersion tests, which may not fully reflect field conditions such as additives, impurities, and long-term exposure. Corrosive fluids can attack rubber far more at high temperature than at room temperature, and compression set, hardness, abrasion resistance, and thermal expansion also affect suitability. Test the material in your application before use, or <a href="contact.html">ask our technical team</a>.
+            </p>
+          </section>
+
           <div class="industry-page__content">
             <div class="industry-page__info">
               <h2 class="industry-page__title title">How To Choose the Right Elastomer</h2>
@@ -89,7 +126,7 @@
                   Selecting the correct sealing material begins with understanding the media, temperature range, pressure, and motion profile that the seal must withstand. Start by mapping operating conditions, then match those requirements to elastomer families with compatible performance envelopes.
                 </p>
                 <p>
-                  Consider regulatory obligations (FDA, USP, NSF), reliability targets, maintenance windows, and any installation constraints. The table below highlights core attributes to help you narrow the field before engaging Garlast engineers for fine tuning.
+                  Consider regulatory obligations (FDA, USP, NSF), reliability targets, maintenance windows, and any installation constraints. The tables below highlight core attributes to help you narrow the field before engaging Garlast engineers for fine tuning.
                 </p>
               </div>
               <div class="industry-page__features">
@@ -107,136 +144,181 @@
           </div>
 
           <div class="industry-page__materials">
-            <h2 class="industry-page__materials-title title">Material Comparison Snapshot</h2>
+            <h2 class="industry-page__materials-title title">Seal Material Types</h2>
+            <div class="specifications-table material-types-table" tabindex="0" role="region" aria-label="Seal material types">
+              <table class="spec-table">
+                <thead>
+                  <tr><th>Abbreviation</th><th>Material</th><th>Temperature Range</th><th>Garlast Prefix</th><th>Common Trade Names</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>FFKM</strong></td><td><a href="ffkm.html">Perfluoroelastomer</a></td><td>&minus;42&nbsp;&deg;C to 327&nbsp;&deg;C (by grade)</td><td>G</td><td>Garlast, Kalrez</td></tr>
+                  <tr><td><strong>FKM</strong></td><td><a href="fkm.html">Fluoroelastomer</a></td><td>&minus;45&nbsp;&deg;C to 204&nbsp;&deg;C</td><td>V</td><td>Viton</td></tr>
+                  <tr><td><strong>FEPM</strong></td><td><a href="fepm.html">Tetrafluoroethylene / Propylene</a></td><td>0&nbsp;&deg;C to 230&nbsp;&deg;C</td><td>A</td><td>Aflas, Dyneon BRE</td></tr>
+                  <tr><td><strong>EPDM</strong></td><td><a href="epdm.html">Ethylene Propylene</a></td><td>&minus;55&nbsp;&deg;C to 125&nbsp;&deg;C (to 150&nbsp;&deg;C peroxide-cured)</td><td>E</td><td>Buna-AP, Dutral, Epsyn, Nordel, Epcar, Keltan, Royalene, Polysar-EPDM</td></tr>
+                  <tr><td><strong>NBR</strong></td><td><a href="nbr.html">Nitrile</a></td><td>Varies by acrylonitrile content; contact Garlast</td><td>N</td><td>Chemigum, Hycar, Breon, Butakon, Butacril, Buna-N, Perbunan, Paracril, Krynac, Europrene-N, Nipol</td></tr>
+                  <tr><td><strong>HNBR</strong></td><td><a href="hnbr.html">Hydrogenated Nitrile</a></td><td>&minus;40&nbsp;&deg;C to 150&nbsp;&deg;C</td><td>Z</td><td>Therban, Tornac, Zetpol</td></tr>
+                  <tr><td><strong>VMQ</strong></td><td><a href="silicone.html">Silicone</a></td><td>&minus;60&nbsp;&deg;C to 204&nbsp;&deg;C (special grades &minus;115&nbsp;&deg;C to 260&nbsp;&deg;C)</td><td>S</td><td>Silastic, Siloprene, Rhodorsil, Silplus</td></tr>
+                  <tr><td><strong>FVMQ</strong></td><td><a href="fluorosilicone.html">Fluorosilicone</a></td><td>&minus;60&nbsp;&deg;C to 177&nbsp;&deg;C</td><td>F</td><td>Silastic LS, FSE</td></tr>
+                  <tr><td><strong>CR</strong></td><td><a href="neoprene.html">Neoprene / Chloroprene</a></td><td>&minus;40&nbsp;&deg;C to 100&nbsp;&deg;C (short-term to 125&nbsp;&deg;C)</td><td>C</td><td>Neoprene, Skyprene, Butaclor, Baypren, Denka</td></tr>
+                  <tr><td><strong>IIR</strong></td><td><a href="butyl.html">Butyl</a></td><td>&minus;55&nbsp;&deg;C to 100&nbsp;&deg;C</td><td>J</td><td>Exxon Butyl, Enjay Butyl, Polysar Butyl, Esso Butyl</td></tr>
+                  <tr><td><strong>AU / EU</strong></td><td><a href="polyurethane.html">Polyurethane</a></td><td>&minus;40&nbsp;&deg;C to 100&nbsp;&deg;C</td><td>Q</td><td>Vibrathane, Pellethane, Urepan, Elastothane, Adiprene, Desmopan, Vulkollan, Estane</td></tr>
+                  <tr><td><strong>ACM</strong></td><td><a href="polyacrylate.html">Polyacrylate</a></td><td>&minus;35&nbsp;&deg;C to 150&nbsp;&deg;C</td><td>P</td><td>Europrene-AR, Krynac, Nipolar, Hycar, Cyanacryl, Noxtite-PA</td></tr>
+                  <tr><td><strong>AEM</strong></td><td><a href="ethylene-acrylic.html">Ethylene Acrylic</a></td><td>&minus;30&nbsp;&deg;C to 150&nbsp;&deg;C</td><td>W</td><td>Vamac</td></tr>
+                  <tr><td><strong>ECO</strong></td><td><a href="epichlorohydrin.html">Epichlorohydrin</a></td><td>&minus;40&nbsp;&deg;C to 125&nbsp;&deg;C</td><td>H</td><td>Hydrin, Herclor, Gechron, Epichlomer</td></tr>
+                  <tr><td><strong>SBR</strong></td><td>Styrene Butadiene</td><td>Contact Garlast</td><td>B</td><td>Buna-S, Cariflex S, Plioflex, Europrene, Pliolite, Buna Huls, Carom, Solprene</td></tr>
+                  <tr><td><strong>NR / IR</strong></td><td>Natural / Isoprene</td><td>Contact Garlast</td><td>R</td><td>Natsyn, Shell Isoprene Rubber</td></tr>
+                  <tr><td><strong>CSM</strong></td><td>Chlorosulfonated Polyethylene</td><td>Contact Garlast</td><td>L</td><td>Hypalon, Noralon</td></tr>
+                  <tr><td><strong>&mdash;</strong></td><td>Polynorbornene</td><td>Contact Garlast</td><td>X</td><td>Norsorex</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="material-note">Trade names are the property of their respective owners.</p>
+          </div>
+
+          <div class="industry-page__materials">
+            <h2 class="industry-page__materials-title title">Garlast&trade; FFKM Grades</h2>
             <div class="specifications-table">
               <table class="spec-table material-table">
                 <thead>
                   <tr>
-                    <th>Material</th>
-                    <th>Temp Range (°C)</th>
-                    <th>Chemical Resistance</th>
-                    <th>Common Applications</th>
-                    <th>Certifications Available</th>
+                    <th>Grade</th>
+                    <th>Characteristics</th>
+                    <th>Hardness (Shore A)</th>
+                    <th>Operating Temperature (&deg;C)</th>
+                    <th>Color</th>
+                    <th>Kalrez&reg; Equivalent</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Garlast™ FFKM</strong></td>
-                    <td>-42 to +316*</td>
-                    <td>Outstanding (acids, bases, solvents, plasmas, strong oxidants)</td>
-                    <td>Semiconductors, chemical processing, aerospace, oil & gas, food & pharmaceutical</td>
-                    <td>USP Class VI, FDA 21 CFR, SEMI F57</td>
+                    <td><strong>Garlast&trade; 1075</strong></td>
+                    <td>Wide range of corrosion resistance</td>
+                    <td>78</td>
+                    <td>-20 to +230</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; CP222</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 1075/1065/1090/1095 <span class="grade-kalrez-equiv">(1075 vs Kalrez® 2035)</span></td>
-                    <td>-15 to +230</td>
-                    <td>Excellent (wide range)</td>
-                    <td>General chemical processing</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 1065</strong></td>
+                    <td>Wide range of corrosion resistance; soft grade for low-pressure sealing</td>
+                    <td>66</td>
+                    <td>Max. +230</td>
+                    <td>Black</td>
+                    <td>&mdash;</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 2075/2090/2175 <span class="grade-kalrez-equiv">(2075 vs Kalrez® 4079)</span></td>
-                    <td>-15 to +316</td>
-                    <td>Excellent (high temp)</td>
-                    <td>High temperature applications</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 1090</strong></td>
+                    <td>Wide range of corrosion resistance; best high-pressure extrusion resistance</td>
+                    <td>92</td>
+                    <td>Max. +230</td>
+                    <td>Black</td>
+                    <td>&mdash;</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 3075/3090 <span class="grade-kalrez-equiv">(3075 vs Kalrez® 7375)</span></td>
-                    <td>-15 to +300</td>
-                    <td>Excellent (hot water &amp; steam)</td>
-                    <td>Steam, CIP/SIP, water vapor service</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 2075</strong></td>
+                    <td>Excellent high-temperature resistance</td>
+                    <td>78</td>
+                    <td>-19 to +316</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 4079</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 4075 <span class="grade-kalrez-equiv">(vs Kalrez® 6221)</span></td>
-                    <td>-15 to +230</td>
-                    <td>Excellent (FDA compliant)</td>
-                    <td>Food & pharmaceutical</td>
-                    <td>FDA 21 CFR</td>
+                    <td><strong>Garlast&trade; 2090</strong></td>
+                    <td>Excellent high-temperature resistance</td>
+                    <td>90</td>
+                    <td>Max. +316</td>
+                    <td>Black</td>
+                    <td>&mdash;</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 6075 <span class="grade-kalrez-equiv">(vs Kalrez® 1050LF)</span></td>
-                    <td>-15 to +230</td>
-                    <td>Excellent (high-temperature amines)</td>
-                    <td>Amine-rich chemical processing</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 3075</strong></td>
+                    <td>Resistant to high-temperature superheated water and steam</td>
+                    <td>79</td>
+                    <td>-20 to +300</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 7375</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 6378 <span class="grade-kalrez-equiv">(vs Kalrez® 6375)</span></td>
-                    <td>-15 to +275</td>
-                    <td>Excellent (broad chemical resistance)</td>
-                    <td>High-temperature general chemical processing</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 3090</strong></td>
+                    <td>Resistant to high-temperature superheated water and steam</td>
+                    <td>89</td>
+                    <td>-20 to +300</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 7390</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 6091 <span class="grade-kalrez-equiv">(vs Kalrez® 0090)</span></td>
-                    <td>-15 to +230</td>
-                    <td>Excellent (EDR / explosion-decompression)</td>
-                    <td>Downhole oil &amp; gas, rapid decompression</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 7080</strong></td>
+                    <td>Highest temperature resistance</td>
+                    <td>79</td>
+                    <td>-18 to +327</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 7075</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 7080 / 7092 <span class="grade-kalrez-equiv">(vs Kalrez® 7075 / 7090)</span></td>
-                    <td>-15 to +325</td>
-                    <td>Excellent (maximum service temperature)</td>
-                    <td>Extreme high-temperature sealing</td>
-                    <td>—</td>
+                    <td><strong>Garlast&trade; 7092</strong></td>
+                    <td>Highest temperature resistance; high hardness</td>
+                    <td>90</td>
+                    <td>-26 to +325</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 7090</td>
                   </tr>
                   <tr>
-                    <td style="padding-left: 2rem; font-size: 0.9rem;">Garlast™ 9075 <span class="grade-kalrez-equiv">(vs Kalrez® 0040)</span></td>
+                    <td><strong>Garlast&trade; 4075</strong></td>
+                    <td>FDA compliant</td>
+                    <td>76</td>
+                    <td>Max. +250</td>
+                    <td>White</td>
+                    <td>&mdash;</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Garlast&trade; 4275</strong></td>
+                    <td>FDA compliant</td>
+                    <td>75</td>
+                    <td>Max. +230</td>
+                    <td>White</td>
+                    <td>&mdash;</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Garlast&trade; 6378</strong></td>
+                    <td>Wide range of corrosion resistance</td>
+                    <td>77</td>
+                    <td>-20 to +275</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 6375</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Garlast&trade; 6075</strong></td>
+                    <td>Resistant to hot amines</td>
+                    <td>76</td>
+                    <td>-22 to +230</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 6380</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Garlast&trade; 9075</strong></td>
+                    <td>Resistant to low temperatures</td>
+                    <td>77</td>
                     <td>-42 to +230</td>
-                    <td>Excellent (low temp)</td>
-                    <td>Cryogenic applications</td>
-                    <td>—</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 0040</td>
                   </tr>
                   <tr>
-                    <td><strong>FKM (Fluoroelastomer)</strong></td>
-                    <td>-20 to +200</td>
-                    <td>Excellent (fuels, oils, many solvents)</td>
-                    <td>Automotive powertrain, oil & gas, general industry</td>
-                    <td>ASTM D2000, FDA grades available</td>
-                  </tr>
-                  <tr>
-                    <td>HNBR</td>
-                    <td>-40 to +150</td>
-                    <td>Very Good (fuel blends, ozone, hot oils)</td>
-                    <td>Automotive driveline, oilfield, industrial machinery</td>
-                    <td>OEM specifications, SAE</td>
-                  </tr>
-                  <tr>
-                    <td>EPDM</td>
-                    <td>-50 to +150</td>
-                    <td>Excellent (steam, water, polar fluids)</td>
-                    <td>Food & beverage, life sciences, HVAC, water treatment</td>
-                    <td>FDA 21 CFR, 3-A, NSF/ANSI 61</td>
-                  </tr>
-                  <tr>
-                    <td>Silicone</td>
-                    <td>-60 to +200</td>
-                    <td>Good (dry heat, ozone, limited fuel resistance)</td>
-                    <td>Medical devices, electronics, extreme cold environments</td>
-                    <td>USP Class VI, ISO 10993, FDA</td>
-                  </tr>
-                  <tr>
-                    <td>PTFE & Blends</td>
-                    <td>-200 to +260</td>
-                    <td>Inert to nearly all chemicals</td>
-                    <td>High-purity fluids, cryogenic applications, valve seats</td>
-                    <td>FDA, USP Class VI, NSF</td>
+                    <td><strong>Garlast&trade; 6095</strong></td>
+                    <td>Rapid gas decompression (RGD) resistance</td>
+                    <td>93</td>
+                    <td>-21 to +230</td>
+                    <td>Black</td>
+                    <td>Kalrez&reg; 0090</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; font-style: italic;">
-              * Temperature range varies by Garlast™ grade. See the comparison tables below for detailed grade specifications.
-            </p>
           </div>
 
           <div class="industry-page__materials">
-            <h2 class="industry-page__materials-title title">Garlast™ FFKM Mechanical Properties Comparison</h2>
+            <h2 class="industry-page__materials-title title">Garlast&trade; FFKM Mechanical Properties Comparison</h2>
             <p style="margin-bottom: 2rem; color: #666;">
-              Compare mechanical properties across all Garlast™ FFKM grades. PDF benchmark grades include the comparable Kalrez® reference below each grade name.
+              Typical physical properties for all Garlast&trade; FFKM grades. Grades with a comparable Kalrez&reg; reference grade show it below the grade name.
             </p>
             <div class="specifications-table material-resistance-table">
               <table class="spec-table">
@@ -244,189 +326,188 @@
                   <tr>
                     <th class="group-col">Category</th>
                     <th class="sticky-col">Grade</th>
-                    <th>Temperature Range (°C)</th>
+                    <th>Service Temperature (&deg;C)</th>
+                    <th>Color</th>
                     <th>Hardness (Shore A)</th>
                     <th>100% Modulus (MPa)</th>
-                    <th>Tensile Strength (MPa)</th>
+                    <th>Tensile Strength at Break (MPa)</th>
                     <th>Elongation at Break (%)</th>
                     <th>Compression Set (%)*</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td class="group-col" rowspan="4">230°C Grades</td>
-                    <td class="sticky-col"><strong>1075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 2035</span></td>
-                    <td>-15 to +230</td>
-                    <td>76</td>
-                    <td>15.0</td>
-                    <td>22.1</td>
-                    <td>139</td>
-                    <td>23</td>
+                    <td class="group-col" rowspan="3">230&deg;C General Purpose</td>
+                    <td class="sticky-col"><strong>1075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; CP222</span></td>
+                    <td>-20 to +230</td>
+                    <td>Black</td>
+                    <td>78</td>
+                    <td>6.84</td>
+                    <td>15.85</td>
+                    <td>178</td>
+                    <td>21</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>1065</strong></td>
-                    <td>-15 to +230</td>
-                    <td>65</td>
-                    <td>3.8</td>
-                    <td>7.8</td>
-                    <td>179</td>
-                    <td>30</td>
+                    <td>Max. +230</td>
+                    <td>Black</td>
+                    <td>66</td>
+                    <td>2.73</td>
+                    <td>16.11</td>
+                    <td>211</td>
+                    <td>19</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>1090</strong></td>
-                    <td>-15 to +230</td>
-                    <td>93</td>
-                    <td>—</td>
-                    <td>19.0</td>
-                    <td>100</td>
-                    <td>30</td>
+                    <td>Max. +230</td>
+                    <td>Black</td>
+                    <td>92</td>
+                    <td>18.2</td>
+                    <td>19.02</td>
+                    <td>115</td>
+                    <td>27</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>1095</strong></td>
-                    <td>-15 to +230</td>
-                    <td>95</td>
-                    <td>—</td>
-                    <td>22.1</td>
-                    <td>81</td>
-                    <td>30</td>
+                    <td class="group-col" rowspan="1">275&deg;C General Purpose</td>
+                    <td class="sticky-col"><strong>6378</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 6375</span></td>
+                    <td>-20 to +275</td>
+                    <td>Black</td>
+                    <td>77</td>
+                    <td>13.09</td>
+                    <td>17.18</td>
+                    <td>141</td>
+                    <td>14</td>
                   </tr>
                   <tr>
-                    <td class="group-col" rowspan="3">316°C Grades</td>
-                    <td class="sticky-col"><strong>2075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 4079</span></td>
-                    <td>-15 to +316</td>
-                    <td>74</td>
-                    <td>9.3</td>
-                    <td>14.7</td>
-                    <td>177</td>
-                    <td>19</td>
+                    <td class="group-col" rowspan="2">316&deg;C High Temperature</td>
+                    <td class="sticky-col"><strong>2075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 4079</span></td>
+                    <td>-19 to +316</td>
+                    <td>Black</td>
+                    <td>78</td>
+                    <td>13.21</td>
+                    <td>19.50</td>
+                    <td>151</td>
+                    <td>12</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>2090</strong></td>
-                    <td>-15 to +316</td>
-                    <td>87</td>
-                    <td>11.8</td>
-                    <td>15.6</td>
-                    <td>123</td>
-                    <td>35</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>2175</strong></td>
-                    <td>-15 to +316</td>
-                    <td>75</td>
-                    <td>9.8</td>
-                    <td>16.5</td>
-                    <td>160</td>
-                    <td>25</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="2">300°C Water/Vapor</td>
-                    <td class="sticky-col"><strong>3075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7375</span></td>
-                    <td>-15 to +300</td>
-                    <td>76</td>
-                    <td>12.5</td>
-                    <td>16.4</td>
-                    <td>144</td>
-                    <td>25</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>3090</strong></td>
-                    <td>-15 to +300</td>
-                    <td>92</td>
-                    <td>15.8</td>
-                    <td>17.6</td>
-                    <td>111</td>
-                    <td>23</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="1">275°C Grades</td>
-                    <td class="sticky-col"><strong>6378</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 6375</span></td>
-                    <td>-15 to +275</td>
-                    <td>76</td>
-                    <td>11.6</td>
-                    <td>15.8</td>
-                    <td>129</td>
-                    <td>15</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="2">325°C Grades</td>
-                    <td class="sticky-col"><strong>7080</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7075</span></td>
-                    <td>-15 to +325</td>
-                    <td>80</td>
-                    <td>12.5</td>
-                    <td>17</td>
-                    <td>153</td>
-                    <td>14</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>7092</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7090</span></td>
-                    <td>-15 to +325</td>
+                    <td>Max. +316</td>
+                    <td>Black</td>
                     <td>90</td>
-                    <td>12.5</td>
-                    <td>17</td>
-                    <td>153</td>
-                    <td>14</td>
+                    <td>&#8212;</td>
+                    <td>18.79</td>
+                    <td>83</td>
+                    <td>12</td>
                   </tr>
                   <tr>
-                    <td class="group-col" rowspan="5">Specialty Grades</td>
-                    <td class="sticky-col"><strong>4075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 6221</span></td>
-                    <td>-15 to +230</td>
-                    <td>73</td>
-                    <td>7.4</td>
-                    <td>13.8</td>
-                    <td>175</td>
-                    <td>22</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>5080</strong></td>
-                    <td>-20 to +230</td>
+                    <td class="group-col" rowspan="2">300&deg;C Water/Steam</td>
+                    <td class="sticky-col"><strong>3075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7375</span></td>
+                    <td>-20 to +300</td>
+                    <td>Black</td>
                     <td>79</td>
-                    <td>8.4</td>
-                    <td>12.6</td>
-                    <td>165</td>
-                    <td>35</td>
+                    <td>12.78</td>
+                    <td>16.14</td>
+                    <td>130</td>
+                    <td>11</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>6075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 1050LF</span></td>
-                    <td>-15 to +230</td>
+                    <td class="sticky-col"><strong>3090</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7390</span></td>
+                    <td>-20 to +300</td>
+                    <td>Black</td>
+                    <td>89</td>
+                    <td>15.00</td>
+                    <td>16.30</td>
+                    <td>136</td>
+                    <td>25</td>
+                  </tr>
+                  <tr>
+                    <td class="group-col" rowspan="2">325&ndash;327&deg;C Highest Temperature</td>
+                    <td class="sticky-col"><strong>7080</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7075</span></td>
+                    <td>-18 to +327</td>
+                    <td>Black</td>
+                    <td>79</td>
+                    <td>13.53</td>
+                    <td>19.70</td>
+                    <td>137</td>
+                    <td>9</td>
+                  </tr>
+                  <tr>
+                    <td class="sticky-col"><strong>7092</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7090</span></td>
+                    <td>-26 to +325</td>
+                    <td>Black</td>
+                    <td>90</td>
+                    <td>&#8212;</td>
+                    <td>18.30</td>
+                    <td>78</td>
+                    <td>11</td>
+                  </tr>
+                  <tr>
+                    <td class="group-col" rowspan="2">FDA Compliant</td>
+                    <td class="sticky-col"><strong>4075</strong></td>
+                    <td>Max. +250</td>
+                    <td>White</td>
+                    <td>76</td>
+                    <td>7.00</td>
+                    <td>24.73</td>
+                    <td>180</td>
+                    <td>28</td>
+                  </tr>
+                  <tr>
+                    <td class="sticky-col"><strong>4275</strong></td>
+                    <td>Max. +230</td>
+                    <td>White</td>
                     <td>75</td>
-                    <td>6.3</td>
-                    <td>21.4</td>
-                    <td>194</td>
+                    <td>6.73</td>
+                    <td>15.80</td>
+                    <td>196</td>
+                    <td>20</td>
+                  </tr>
+                  <tr>
+                    <td class="group-col" rowspan="3">Specialty Grades</td>
+                    <td class="sticky-col"><strong>6075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 6380</span></td>
+                    <td>-22 to +230</td>
+                    <td>Black</td>
+                    <td>76</td>
+                    <td>5.20</td>
+                    <td>16.92</td>
+                    <td>213</td>
                     <td>19</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>6091</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 0090</span></td>
-                    <td>-15 to +230</td>
-                    <td>90</td>
-                    <td>18.4</td>
-                    <td>20.1</td>
-                    <td>118</td>
-                    <td>26</td>
+                    <td class="sticky-col"><strong>9075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 0040</span></td>
+                    <td>-42 to +230</td>
+                    <td>Black</td>
+                    <td>77</td>
+                    <td>4.30</td>
+                    <td>16.70</td>
+                    <td>257</td>
+                    <td>28</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>9075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 0040</span></td>
-                    <td>-42 to +230</td>
-                    <td>75</td>
-                    <td>4.3</td>
-                    <td>16.7</td>
-                    <td>257</td>
+                    <td class="sticky-col"><strong>6095</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 0090</span></td>
+                    <td>-21 to +230</td>
+                    <td>Black</td>
+                    <td>93</td>
+                    <td>16.99</td>
+                    <td>20.29</td>
+                    <td>129</td>
                     <td>30</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; font-style: italic;">
-              * Compression set values measured after 70 h at 204&nbsp;°C.
+              * Compression set measured after 70 h at 204&nbsp;&deg;C (400&nbsp;&deg;F). Typical values; not to be used for specifications. &ldquo;Max.&rdquo; indicates that no lowest service temperature is listed for the grade. Lowest service temperatures per Garlast Seal proprietary method; performance will vary with seal design and application specifics.
             </p>
             <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; font-style: italic;">
-              Test Methods: Hardness - ASTM D2240; Modulus & Tensile Strength - ASTM D412, 500mm/min; Elongation - ASTM D412, 500mm/min; Compression Set - ASTM D395B, 214-O-RING
+              Test Methods: Hardness &ndash; ASTM D2240; 100% Modulus, Tensile Strength &amp; Elongation &ndash; ASTM D412, 500 mm/min; Compression Set &ndash; ASTM D395 B, pellets
             </p>
           </div>
 
           <div class="industry-page__materials" style="margin-top: 4rem;">
-            <h2 class="industry-page__materials-title title">Garlast™ FFKM Chemical Media Resistance Comparison</h2>
+            <h2 class="industry-page__materials-title title">Garlast&trade; FFKM Chemical Compatibility</h2>
             <p style="margin-bottom: 2rem; color: #666;">
-              Compare chemical resistance ratings across all Garlast™ FFKM grades. Grades benchmarked in the Garlast vs Kalrez® guide show the comparable Kalrez® reference below each grade name; dark green cells highlight documented Garlast™ advantages.
+              Chemical ratings from the individual Garlast&trade; data sheets. Grades with a comparable Kalrez&reg; reference grade show it below the grade name.
             </p>
             <div class="specifications-table material-resistance-table">
               <table class="spec-table">
@@ -434,38 +515,38 @@
                   <tr>
                     <th class="group-col">Category</th>
                     <th class="sticky-col">Grade</th>
-                    <th>Aromatic/aliphatic hydrocarbon-based oils</th>
+                    <th>Aromatic/aliphatic oil</th>
                     <th>Acids</th>
-                    <th>Alkalis</th>
+                    <th>Bases</th>
                     <th>Alcohols</th>
                     <th>Aldehydes</th>
                     <th>Amines</th>
                     <th>Ethers</th>
                     <th>Esters</th>
                     <th>Ketones</th>
-                    <th>Superheated water, water vapor</th>
-                    <th>Strong oxidants</th>
-                    <th>Ethylene oxide / propylene oxide</th>
+                    <th>Steam/hot water</th>
+                    <th>Strong oxidizers</th>
+                    <th>Ethylene oxide</th>
                     <th>Hot air</th>
                   </tr>
                 </thead>
                 <tbody>
-<tr>
-                    <td class="group-col" rowspan="4">230°C Grades</td>
-                    <td class="sticky-col"><strong>1075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 2035</span></td>
+                  <tr>
+                    <td class="group-col" rowspan="3">230&deg;C General Purpose</td>
+                    <td class="sticky-col"><strong>1075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; CP222</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>1065</strong></td>
@@ -474,14 +555,14 @@
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>1090</strong></td>
@@ -490,345 +571,321 @@
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>1095</strong></td>
+                    <td class="group-col" rowspan="1">275&deg;C General Purpose</td>
+                    <td class="sticky-col"><strong>6378</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 6375</span></td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-verygood">Very good</td>
                   </tr>
                   <tr>
-                    <td class="group-col" rowspan="3">316°C Grades<sup>*</sup></td>
-                    <td class="sticky-col"><strong>2075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 4079</span></td>
+                    <td class="group-col" rowspan="2">316&deg;C High Temperature</td>
+                    <td class="sticky-col"><strong>2075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 4079</span></td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-poor">Poor</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-poor">Poor</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-fair">Fair</td>
-                    <td class="resistance-na">N/A</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
+                    <td class="resistance-poor">Not rec.</td>
+                    <td class="resistance-excellent">Excellent</td>
                   </tr>
                   <tr>
                     <td class="sticky-col"><strong>2090</strong></td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-poor">Poor</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-poor">Poor</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-fair">Fair</td>
-                    <td class="resistance-na">N/A</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
+                    <td class="resistance-poor">Not rec.</td>
                     <td class="resistance-excellent">Excellent</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>2175</strong></td>
+                    <td class="group-col" rowspan="2">300&deg;C Water/Steam</td>
+                    <td class="sticky-col"><strong>3075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7375</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-poor">Poor</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                  </tr>
+                  <tr>
+                    <td class="sticky-col"><strong>3090</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7390</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-poor">Poor</td>
+                    <td class="resistance-good">Good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-good">Good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                  </tr>
+                  <tr>
+                    <td class="group-col" rowspan="2">325&ndash;327&deg;C Highest Temperature</td>
+                    <td class="sticky-col"><strong>7080</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7075</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-fair">Fair</td>
-                    <td class="resistance-na">N/A</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
+                    <td class="resistance-poor">Not rec.</td>
                     <td class="resistance-excellent">Excellent</td>
                   </tr>
                   <tr>
-                    <td class="group-col" rowspan="2">300°C Water/Vapor</td>
-                    <td class="sticky-col"><strong>3075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7375</span></td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-good">Good</td>
+                    <td class="sticky-col"><strong>7092</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 7090</span></td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-fair">Fair</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
                     <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
+                    <td class="resistance-poor">Not rec.</td>
+                    <td class="resistance-excellent">Excellent</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>3090</strong></td>
+                    <td class="group-col" rowspan="2">FDA Compliant</td>
+                    <td class="sticky-col"><strong>4075</strong></td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="1">275°C Grades</td>
-                    <td class="sticky-col"><strong>6378</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 6375</span></td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-poor">Poor</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="2">325°C Grades</td>
-                    <td class="sticky-col"><strong>7080</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7075</span></td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>7092</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 7090</span></td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
-                  </tr>
-                  <tr>
-                    <td class="group-col" rowspan="5">Specialty Grades</td>
-                    <td class="sticky-col"><strong>4075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 6221</span></td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-good">Good</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
-                  </tr>
-                  <tr>
-                    <td class="sticky-col"><strong>5080</strong></td>
-                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>6075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 1050LF</span></td>
+                    <td class="sticky-col"><strong>4275</strong></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent resistance-advantage">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>6091</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 0090</span></td>
+                    <td class="group-col" rowspan="3">Specialty Grades</td>
+                    <td class="sticky-col"><strong>6075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 6380</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-fair">Fair</td>
-                    <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
                   </tr>
                   <tr>
-                    <td class="sticky-col"><strong>9075</strong><br><span class="grade-kalrez-equiv">vs Kalrez® 0040</span></td>
+                    <td class="sticky-col"><strong>9075</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 0040</span></td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-verygood">Very good</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
                     <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-good">Good</td>
+                  </tr>
+                  <tr>
+                    <td class="sticky-col"><strong>6095</strong><br><span class="grade-kalrez-equiv">vs Kalrez&reg; 0090</span></td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
+                    <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-excellent">Excellent</td>
                     <td class="resistance-good">Good</td>
-                    <td class="resistance-fair">Fair</td>
                     <td class="resistance-excellent">Excellent</td>
-                    <td class="resistance-fair">Fair</td>
+                    <td class="resistance-good">Good</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p style="margin-top: 1.5rem; font-size: 0.9rem; color: #666;">
-              <strong>Rating Legend:</strong> (++++ Excellent · +++ Good · ++ Fair · + Poor · × N/A)  
+              <strong>Rating Legend:</strong>
               <span class="resistance-excellent" style="padding: 0.25rem 0.5rem; border-radius: 4px; margin-right: 0.5rem;">Excellent</span>
+              <span class="resistance-verygood" style="padding: 0.25rem 0.5rem; border-radius: 4px; margin-right: 0.5rem;">Very good</span>
               <span class="resistance-good" style="padding: 0.25rem 0.5rem; border-radius: 4px; margin-right: 0.5rem;">Good</span>
               <span class="resistance-fair" style="padding: 0.25rem 0.5rem; border-radius: 4px; margin-right: 0.5rem;">Fair</span>
-              <span class="resistance-poor" style="padding: 0.25rem 0.5rem; border-radius: 4px; margin-right: 0.5rem;">Poor</span>
-              <span class="resistance-na" style="padding: 0.25rem 0.5rem; border-radius: 4px;">N/A</span>
+              <span class="resistance-poor" style="padding: 0.25rem 0.5rem; border-radius: 4px;">Not recommended</span>
             </p>
             <p style="margin-top: 1rem; font-size: 0.85rem; color: #666; font-style: italic;">
-              * 2075, 2090, and 2175 are not intended for use with amines, superheated water/vapor, or ethylene/propylene oxide.<br>
-              ** 5080 is specifically designed for strong oxidizing media (halogens, thermo-oxidizing acids).<br>
-              *** 6075 is specifically designed for high-temperature amine resistance (&gt;70°C).<br>
               For detailed specifications and application guidance, <a href="contact.html" style="color: var(--color-primary);">contact Garlast technical support</a>.
             </p>
           </div>
 
-
           <div class="industry-page__materials" style="margin-top: 4rem;">
-            <h2 class="industry-page__materials-title title">Garlast™ vs Kalrez® &mdash; Documented Performance Advantages</h2>
+            <h2 class="industry-page__materials-title title">Garlast&trade; vs Kalrez&reg; &mdash; Brand Comparison</h2>
             <p style="margin-bottom: 1.5rem; color: #666;">
-              The following grades show measurable advantages over the comparable Kalrez® reference grade in Garlast internal testing (see <em>Garlast Vs Kalrez</em> comparison guide). Dark green cells in the chemical resistance table above mark the same advantages.
+              Garlast&trade; perfluoroelastomer (FFKM) grades are engineered to meet the same demanding requirements as leading industry brands, including broad chemical resistance, high-temperature service, and reliable sealing in critical applications. In Garlast's internal testing, several grades match or exceed comparable reference compounds in specific areas &ndash; such as superheated water and steam, hot-air aging, amine exposure, ethylene oxide/propylene oxide, and extreme service temperatures &ndash; while offering consistent supply and application support from Garlast Seal Company. Grade selection should always be based on your operating conditions, media, and hardware. Garlast technical support can help you identify the most suitable compound and confirm performance for your application.
             </p>
             <div class="specifications-table kalrez-advantage-table">
               <table class="spec-table">
                 <thead>
                   <tr>
-                    <th>Garlast™ Grade</th>
-                    <th>Comparable Kalrez® Grade</th>
-                    <th>Primary Advantage</th>
-                    <th>Garlast Rating</th>
-                    <th>Application Notes</th>
+                    <th>Garlast&trade; Grade</th>
+                    <th>Kalrez&reg; Grade</th>
+                    <th>Primary Characteristic</th>
+                    <th>Service Temperature</th>
+                    <th>Hardness, Shore A</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>1075</strong></td>
-                    <td>2035</td>
-                    <td>Ethylene oxide / propylene oxide</td>
-                    <td class="advantage-highlight">Excellent</td>
-                    <td>Kalrez® 2035 rated not applicable (×) for EtO/PO; Garlast™ 1075 rated Excellent</td>
-                  </tr>
-                  <tr>
-                    <td><strong>2075</strong></td>
-                    <td>4079</td>
-                    <td>Hot air</td>
-                    <td class="advantage-highlight">Excellent</td>
-                    <td>Superior hot-air aging at 316&nbsp;°C continuous service</td>
-                  </tr>
-                  <tr>
-                    <td><strong>3075</strong></td>
-                    <td>7375</td>
-                    <td>Superheated water &amp; steam</td>
-                    <td class="advantage-highlight">Excellent</td>
-                    <td>Steam and hot-water resistance for 300&nbsp;°C service</td>
-                  </tr>
-                  <tr>
-                    <td><strong>6075</strong></td>
-                    <td>1050LF</td>
-                    <td>Amines</td>
-                    <td class="advantage-highlight">Excellent</td>
-                    <td>High-temperature amine environments (&gt;70&nbsp;°C)</td>
+                    <td>CP222</td>
+                    <td>General purpose, broadest chemical resistance</td>
+                    <td>&minus;20&nbsp;&deg;C to 230&nbsp;&deg;C</td>
+                    <td>78</td>
                   </tr>
                   <tr>
                     <td><strong>6378</strong></td>
                     <td>6375</td>
-                    <td>Superheated water &amp; steam</td>
-                    <td class="advantage-highlight">Excellent</td>
-                    <td>Extended chemical envelope to 275&nbsp;°C with improved steam resistance</td>
+                    <td>General purpose, broadest chemical resistance</td>
+                    <td>&minus;20&nbsp;&deg;C to 275&nbsp;&deg;C</td>
+                    <td>77</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2075</strong></td>
+                    <td>4079</td>
+                    <td>High temperature, high mechanical strength</td>
+                    <td>&minus;19&nbsp;&deg;C to 316&nbsp;&deg;C</td>
+                    <td>78</td>
                   </tr>
                   <tr>
                     <td><strong>7080</strong></td>
                     <td>7075</td>
-                    <td>Hot air; maximum service temperature</td>
-                    <td class="advantage-highlight">Excellent / 325&nbsp;°C</td>
-                    <td>Highest continuous-use temperature in the Garlast™ line</td>
+                    <td>Highest temperature resistance, lowest compression set</td>
+                    <td>&minus;18&nbsp;&deg;C to 327&nbsp;&deg;C</td>
+                    <td>79</td>
                   </tr>
                   <tr>
                     <td><strong>7092</strong></td>
                     <td>7090</td>
-                    <td>Hot air; maximum service temperature</td>
-                    <td class="advantage-highlight">Excellent / 325&nbsp;°C</td>
-                    <td>High-hardness (90 Shore A) grade for extreme temperature sealing</td>
+                    <td>High temperature, high hardness</td>
+                    <td>&minus;26&nbsp;&deg;C to 325&nbsp;&deg;C</td>
+                    <td>90</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3075</strong></td>
+                    <td>7375</td>
+                    <td>High temperature, broad chemical &amp; water/steam resistance</td>
+                    <td>&minus;20&nbsp;&deg;C to 300&nbsp;&deg;C</td>
+                    <td>79</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3090</strong></td>
+                    <td>7390</td>
+                    <td>High temperature, broad chemical &amp; water/steam resistance, high hardness</td>
+                    <td>&minus;20&nbsp;&deg;C to 300&nbsp;&deg;C</td>
+                    <td>89</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6075</strong></td>
+                    <td>6380</td>
+                    <td>Strong amines</td>
+                    <td>&minus;22&nbsp;&deg;C to 230&nbsp;&deg;C</td>
+                    <td>76</td>
                   </tr>
                   <tr>
                     <td><strong>9075</strong></td>
                     <td>0040</td>
-                    <td>Minimum service temperature</td>
-                    <td class="advantage-highlight">−42&nbsp;°C</td>
-                    <td>Lowest minimum operating temperature vs comparable Kalrez® grade (−15&nbsp;°C)</td>
+                    <td>Low temperature</td>
+                    <td>&minus;42&nbsp;&deg;C to 230&nbsp;&deg;C</td>
+                    <td>77</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6095</strong></td>
+                    <td>0090</td>
+                    <td>Rapid gas decompression (RGD) resistance</td>
+                    <td>&minus;21&nbsp;&deg;C to 230&nbsp;&deg;C</td>
+                    <td>93</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <div class="kalrez-advantage-legend">
-              <span><span class="kalrez-advantage-legend__swatch" aria-hidden="true"></span> Advantage cell in chemical resistance table</span>
-            </div>
             <p style="margin-top: 1rem; font-size: 0.85rem; color: #666; font-style: italic;">
-              Chemical resistance scale: ++++ Excellent · +++ Good · ++ Fair · + Poor · × Not applicable. Kalrez® is a registered trademark of DuPont de Nemours, Inc.
+              Kalrez&reg; is a registered trademark of DuPont.
             </p>
           </div>
 
@@ -845,7 +902,7 @@
               </div>
               <div class="application-item">
                 <h3>3. Match Material Families</h3>
-                <p>Use the comparison table above to shortlist elastomer families that meet chemical and thermal demands. Evaluate trade-offs such as cost, availability, and mechanical properties.</p>
+                <p>Use the chemical search and comparison tables above to shortlist materials and grades that meet chemical and thermal demands. Evaluate trade-offs such as cost, availability, and mechanical properties.</p>
               </div>
               <div class="application-item">
                 <h3>4. Validate In Application</h3>
@@ -885,8 +942,9 @@
     </main>
   </div>
   <script src="js/script.js"></script>
+  <script src="js/chemical-data.js"></script>
+  <script src="js/chemical-search.js"></script>
 </body>
 
 </html>
-
 
