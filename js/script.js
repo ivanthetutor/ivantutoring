@@ -9,9 +9,23 @@ document.addEventListener("click", function (event) {
 
 // Dropdown menu functionality
 document.addEventListener("DOMContentLoaded", function () {
-  const dropdownLinks = document.querySelectorAll(".menu__item_dropdown > .menu__link");
+  // Rows that open a submenu: top-level items, and Material Selection inside References
+  const submenuSelector = ".menu__item_dropdown, .menu__dropdown-item_flyout";
 
-  dropdownLinks.forEach((link) => {
+  function setOpen(item, open) {
+    item.classList.toggle("active", open);
+    item.firstElementChild.setAttribute("aria-expanded", String(open));
+  }
+
+  function closeMenu() {
+    document.querySelectorAll(submenuSelector).forEach((item) => {
+      item.classList.remove("active");
+      item.firstElementChild.removeAttribute("aria-expanded");
+    });
+    document.body.classList.remove("menu-open");
+  }
+
+  document.querySelectorAll(".menu__list a").forEach((link) => {
     link.addEventListener("click", function (e) {
       const isMobileNav =
         window.innerWidth <= 767.99 || document.body.classList.contains("menu-open");
@@ -19,48 +33,24 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
       }
 
-      const clickedLabel = e.target.closest(".menu__link-label");
-      if (clickedLabel) {
-        document.body.classList.remove("menu-open");
-        document.querySelectorAll(".menu__item_dropdown").forEach((item) => {
-          item.classList.remove("active");
-        });
+      const item = link.parentElement;
+      const opensSubmenu = item.matches(submenuSelector);
+
+      // Tapping the text (or a link without a submenu) opens the page
+      if (!opensSubmenu || e.target.closest(".menu__link-label")) {
+        closeMenu();
         return;
       }
 
+      // Tapping anywhere else on the row opens or closes its submenu
       e.preventDefault();
-      e.stopPropagation();
-
-      const parentItem = this.closest(".menu__item_dropdown");
-      const isActive = parentItem.classList.contains("active");
-
-      if (window.innerWidth <= 767.99) {
-        document.querySelectorAll(".menu__item_dropdown").forEach((item) => {
-          if (item !== parentItem) {
-            item.classList.remove("active");
-          }
-        });
-      }
-
-      if (isActive) {
-        parentItem.classList.remove("active");
-      } else {
-        parentItem.classList.add("active");
-      }
-    });
-  });
-
-  // Close dropdown when clicking on a dropdown link
-  const dropdownMenuLinks = document.querySelectorAll(".menu__dropdown-link");
-  dropdownMenuLinks.forEach((link) => {
-    link.addEventListener("click", function () {
-      document.querySelectorAll(".menu__item_dropdown").forEach((item) => {
-        item.classList.remove("active");
+      const open = !item.classList.contains("active");
+      Array.from(item.parentElement.children).forEach((sibling) => {
+        if (sibling !== item && sibling.matches(submenuSelector)) {
+          setOpen(sibling, false);
+        }
       });
-      // Close mobile menu if open
-      if (window.innerWidth <= 767.99) {
-        document.body.classList.remove("menu-open");
-      }
+      setOpen(item, open);
     });
   });
 });

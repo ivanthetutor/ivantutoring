@@ -5340,3 +5340,78 @@ a.chem-tile:focus-visible {
     padding: 1.5rem;
   }
 }
+
+/* ****************MOBILE MENU: ROW TAP AREAS AND MATERIALS SUBMENU**************** */
+@media (max-width: 47.999rem) {
+  /* Padding instead of margins, so the space around the text is part of the row */
+  .menu__item:not(:last-child) {
+    margin-bottom: 0;
+  }
+
+  .menu__link,
+  .menu__link.menu__link--has-dropdown {
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+  }
+
+  .menu__item:last-child {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+  }
+
+  .menu__item_dropdown.active .menu__dropdown {
+    max-height: 100rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+  }
+
+  .menu__dropdown-item_flyout > .menu__dropdown-link {
+    position: relative;
+  }
+
+  .menu__dropdown-item_flyout > .menu__dropdown-link::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 1.125rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-top: -0.25rem;
+    border-right: 0.125rem solid currentColor;
+    border-bottom: 0.125rem solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.3s ease;
+  }
+
+  .menu__dropdown-item_flyout.active > .menu__dropdown-link::after {
+    transform: rotate(45deg);
+  }
+
+  .menu__dropdown-item_flyout.active > .menu__flyout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0.25rem 0 0.75rem 0.938rem;
+    padding: 0 0 0 0.25rem;
+    list-style: none;
+    border-left: 2px solid var(--color-accent-light);
+  }
+
+  .menu__flyout-link {
+    display: block;
+    height: 100%;
+    padding: 0.5rem 0.5rem 0.5rem 0.75rem;
+    color: var(--color-text);
+    text-decoration: none;
+    line-height: 1.3;
+  }
+
+  .menu__flyout-link strong {
+    display: block;
+    font-weight: 600;
+  }
+
+  .menu__flyout-link span {
+    font-size: 0.8125rem;
+    color: #55606e;
+  }
+}
